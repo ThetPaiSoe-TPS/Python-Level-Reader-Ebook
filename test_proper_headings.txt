@@ -1,0 +1,9 @@
+## Main Heading (H2) - Blue
+### Subheading (H3) - Teal
+#### Detailed Point (H4) - Brown
+
+This paragraph contains **bold text** and **important keywords**.
+
+Another paragraph with **different terms** and **specific examples**.
+- **Term 1** - definition
+- **Term 2** - explanation

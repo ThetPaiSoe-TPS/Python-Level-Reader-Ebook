@@ -1,0 +1,242 @@
+Sentence Simplification Report for B1 Level (Penguin Readers Level 3-4)
+Original file: .\SymphonyInTheDark.txt
+Simplified file: .\SymphonyInTheDark_simplified.txt
+Total sentences processed: 40
+Sentences simplified: 39
+
+================================================================================
+
+Change 1:
+  Original: The aperture of the submersible's viewport, a small circle of tempered glass against the abyssal dark, framed a reality so alien it seemed to belong to a different celestial body entirely.
+  Simplified: The aperture of the submersible 's viewport, a small circle of tempered glass against the abyssal dark. Framed a reality. Alien it seemed to belong to a different celestial body entirely.
+  Complexity reduction: FK 16.3 -> 9.0
+  Length: 35 -> 35 words
+
+Change 2:
+  Original: This was the midnight zone, a realm where the sun's photons, those fundamental messengers of life, have been extinct for millennia, leaving behind a perpetual, stygian night that presses down with the weight of the ocean itself.
+  Simplified: This was the midnight zone, a realm where the sun 's photons. Those fundamental messengers of life, have been extinct for millennia, leaving behind a perpetual. Stygian night that presses down with the weight of the ocean itself.
+  Complexity reduction: FK 17.3 -> 7.7
+  Length: 44 -> 44 words
+
+Change 3:
+  Original: Here, the ambient pressure is a crushing, omnipresent force, capable of imploding the lungs of any creature not armored by evolution itself, a constant, silent testament to the immense hostility of this deep frontier.
+  Simplified: Here, the ambient pressure is a crushing, omnipresent force. Capable of imploding the lungs of any creature not armored by evolution itself, a constant. Silent testament to the immense hostility of this deep frontier.
+  Complexity reduction: FK 18.8 -> 10.0
+  Length: 40 -> 40 words
+
+Change 4:
+  Original: The documentary crew, ensconced within their titanium-hulled sanctuary, were not merely observers but interlopers, their submersible a fragile bubble of light and atmosphere in a world defined by its absence.
+  Simplified: The documentary crew, ensconced within their titanium-hulled sanctuary, were not merely observers. Interlopers, their submersible a fragile bubble of light. Atmosphere in a world defined by its absence.
+  Complexity reduction: FK 18.5 -> 11.2
+  Length: 34 -> 34 words
+
+Change 5:
+  Original: Through the murk, bioluminescent organisms pulsed with ethereal light—not for the benefit of human eyes, but as a complex language of attraction, warning, and predation, a silent symphony of light conducted in the total blackness.
+  Simplified: Through the murk, bioluminescent organisms pulsed with ethereal light—not for the benefit of human eyes. As a complex language of attraction, warning. Predation, a silent symphony of light conducted in the total blackness.
+  Complexity reduction: FK 19.6 -> 10.9
+  Length: 41 -> 39 words
+
+Change 6:
+  Original: A siphonophore, a colonial organism that could stretch longer than a blue whale, drifted past, a translucent, gelatinous train of specialized individuals functioning as a single, integrated entity, blurring the line between creature and ecosystem.
+  Simplified: A siphonophore, a colonial organism that could stretch longer than a blue whale, floated past. A translucent, gelatinous train of specialized individuals functioning as a single, integrated entity. Blurring the line between creature. System.
+  Complexity reduction: FK 21.0 -> 11.4
+  Length: 42 -> 42 words
+
+Change 7:
+  Original: It was a living embodiment of a decentralized network, a concept our terrestrial societies are only just beginning to grapple with.
+  Simplified: It was a living embodiment of a decentralized network. A concept our terrestrial societies are only just beginning to grapple with.
+  Complexity reduction: FK 15.6 -> 11.5
+  Length: 23 -> 23 words
+
+Change 8:
+  Original: Nearby, a dragonfish lurked, its own light organs emitting a spectral red glow—a wavelength invisible to most other deep-sea inhabitants, granting it a private, predatory spectrum through which to hunt its unsuspecting prey.
+  Simplified: Nearby, a dragonfish lurked. Its own light organs emitting a spectral red glow—a wavelength unseen to most other deep-sea inhabitants. Granting it a private, predatory spectrum through which to hunt its unsuspecting prey.
+  Complexity reduction: FK 17.7 -> 8.4
+  Length: 38 -> 38 words
+
+Change 9:
+  Original: This evolutionary arms race, fought not with claws and teeth but with photophores and specialized retinas, had been raging in the darkness for eons, a silent war waged in the language of light.
+  Simplified: This evolutionary arms race, fought not with claws. Teeth but with photophores. Specialized retinas, had been raging in the darkness for eons. A silent war waged in the language of light.
+  Complexity reduction: FK 14.1 -> 4.6
+  Length: 37 -> 37 words
+
+Change 10:
+  Original: This voyage, however, was not solely an exercise in biological discovery; it was an investigation into the geological and chemical underpinnings of our planet.
+  Simplified: This voyage, but. Was not solely an exercise in biological discovery; it was an investigation into the geological. Chemical underpinnings of our planet.
+  Complexity reduction: FK 19.8 -> 13.1
+  Length: 28 -> 28 words
+
+Change 11:
+  Original: The submersible’s pilot deftly maneuvered the craft towards the base of a hydrothermal vent, a geological feature as dramatic as any terrestrial volcano.
+  Simplified: The submersible ’ s pilot deftly maneuvered the craft towards the base of a hydrothermal vent. A geological feature as dramatic as any terrestrial volcano.
+  Complexity reduction: FK 16.5 -> 12.7
+  Length: 27 -> 27 words
+
+Change 12:
+  Original: Here, superheated water, enriched with dissolved minerals from the Earth’s crust, gushed forth from chimneys of precipitated sulfur, creating a plume of inky, super-heated brine.
+  Simplified: Here, superheated water, enriched with dissolved minerals from the Earth ’ s crust. Gushed forth from chimneys of precipitated sulfur, creating a plume of inky, super-heated brine.
+  Complexity reduction: FK 15.4 -> 10.4
+  Length: 33 -> 33 words
+
+Change 13:
+  Original: This was a world turned upside down, where the primary energy source was not sunlight but chemosynthesis, a process by which bacteria harnessed energy from the vent’s chemical cocktail.
+  Simplified: This was a world turned upside down, where the primary energy source was not sunlight. Chemosynthesis, a process by which bacteria harnessed energy from the vent ’ s chemical cocktail.
+  Complexity reduction: FK 14.8 -> 9.2
+  Length: 34 -> 34 words
+
+Change 14:
+  Original: These bacteria formed the foundation of a bizarre oasis, a vibrant community of giant tube worms with their crimson plumes, pale crabs, and eelpout fish, all thriving in conditions that would be instantly lethal to surface life.
+  Simplified: These bacteria formed the foundation of a bizarre oasis. A vibrant community of giant tube worms with their crimson plumes, pale crabs. Eelpout fish, all thriving in conditions that would be right away lethal to surface life.
+  Complexity reduction: FK 17.7 -> 7.7
+  Length: 42 -> 42 words
+
+Change 15:
+  Original: The sheer philosophical weight of this discovery was immense: it suggested that life could emerge and flourish in the absence of a sun, expanding the potential for habitable zones not just on our own planet, but on icy moons like Europa or Enceladus, where similar subsurface oceans might harbor their own, as-yet-unimagined ecosystems.
+  Simplified: The sheer philosophical weight of this discovery was immense: it suggested that life could emerge. Flourish in the absence of a sun. Expanding the potential for habitable zones not just on our own planet. On icy moons like Europa. Enceladus, where similar subsurface oceans might harbor their own, as-yet-unimagined ecosystems.
+  Complexity reduction: FK 25.1 -> 8.8
+  Length: 59 -> 58 words
+
+Change 16:
+  Original: The hiss of the vent, a sound like a thousand angry serpents, was the sound of a primordial Earth, a reminder of the planet's violent, creative core.
+  Simplified: The hiss of the vent, a sound like a thousand angry serpents. Was the sound of a primordial Earth, a reminder of the planet 's violent. Creative core.
+  Complexity reduction: FK 12.4 -> 7.1
+  Length: 33 -> 33 words
+
+Change 17:
+  Original: The narrative then shifted from the deep sea to the cold desert of the Atacama Plateau, a landscape so arid and exposed that it serves as an analog for the Martian surface.
+  Simplified: The narrative then shifted from the deep sea to the cold desert of the Atacama Plateau. A land. Arid. Exposed that it serves as an analog for the Martian surface.
+  Complexity reduction: FK 14.2 -> 7.6
+  Length: 34 -> 34 words
+
+Change 18:
+  Original: Here, the documentary followed a team of astrobiologists, their work a testament to the interdisciplinary nature of modern science, blending geology, microbiology, and astronomy into a single, cohesive quest.
+  Simplified: Here, the documentary followed a team of astrobiologists. Their work a testament to the interdisciplinary nature of modern science, blending geology, microbiology. Astronomy into a single, cohesive quest.
+  Complexity reduction: FK 22.6 -> 15.4
+  Length: 36 -> 35 words
+
+Change 19:
+  Original: They were searching not for macroscopic life, but for endoliths—microorganisms that inhabit the interior of rocks, subsisting on trace minerals and moisture, their metabolic processes so slow as to be almost imperceptible.
+  Simplified: They were searching not for macroscopic life. For endoliths—microorganisms that inhabit the interior of rocks, subsisting on trace minerals. Moisture, their metabolic processes so slow as to be almost imperceptible.
+  Complexity reduction: FK 18.6 -> 10.7
+  Length: 36 -> 35 words
+
+Change 20:
+  Original: These extremophiles, as they are known, are masters of survival, existing on the razor's edge of habitability.
+  Simplified: These extremophiles, as they are known, are masters of survival. Existing on the razor 's edge of habitability.
+  Complexity reduction: FK 10.5 -> 6.9
+  Length: 22 -> 22 words
+
+Change 21:
+  Original: The process of finding them was painstaking: rock samples were carefully collected, sterilized on the exterior, and then crushed within a sterile environment, a methodology designed to prevent contamination from the very world the scientists inhabited.
+  Simplified: The process of finding them was painstaking: rock samples were carefully collected, sterilized on the exterior. Then crushed within a sterile environment. A methodology designed to prevent contamination from the very world the scientists inhabited.
+  Complexity reduction: FK 21.7 -> 12.6
+  Length: 41 -> 40 words
+
+Change 22:
+  Original: The extracted material was then analyzed using a panoply of sophisticated instruments: gas chromatographs and mass spectrometers that could identify the unique chemical signatures of life, the phospholipid fatty acids and complex organic molecules that betray a biological presence.
+  Simplified: The extracted material was then analyzed using a panoply of sophisticated instruments: gas chromatographs. Mass spectrometers that could identify the unique chemical signatures of life, the phospholipid fatty acids. Complex organic molecules that betray a biological feeling.
+  Complexity reduction: FK 24.4 -> 14.7
+  Length: 42 -> 42 words
+
+Change 23:
+  Original: The implications were profound: if life could persist in such a marginal environment on Earth, tucked away in the microscopic pores of a salt crystal or a volcanic rock, then the presence of similar microbial life on Mars, sheltered from the harsh radiation and extreme temperatures, was not merely a possibility, but a distinct probability.
+  Simplified: The implications were profound: if life could continue in such a marginal environment on Earth. Tucked away in the microscopic pores of a salt crystal. A volcanic rock, then the feeling of similar microbial life on Mars. Sheltered from the harsh radiation. Extreme temperatures, was not merely a possibility, but a distinct probability.
+  Complexity reduction: FK 26.2 -> 9.5
+  Length: 62 -> 62 words
+
+Change 24:
+  Original: The scientists spoke not of "if" but of "when," their conversations imbued with a quiet, determined optimism.
+  Simplified: The scientists spoke not of `` if ''. Of `` when, '' their conversations imbued with a quiet, determined optimism.
+  Complexity reduction: FK 11.2 -> 8.2
+  Length: 24 -> 24 words
+
+Change 25:
+  Original: Interwoven with these extreme environments was the story of the human element, the inherent drive that propels explorers into these inhospitable realms.
+  Simplified: Interwoven with these extreme environments was the story of the human element. The inherent drive that propels explorers into these inhospitable realms.
+  Complexity reduction: FK 16.1 -> 11.8
+  Length: 24 -> 24 words
+
+Change 26:
+  Original: It is a compulsion that seems hardwired into our species, a potent blend of curiosity and ambition that has led us from the savannas of Africa to the summit of Everest and the surface of the moon.
+  Simplified: It is a compulsion that seems hardwired into our species, a potent blend of curiosity. Ambition that has led us from the savannas of Africa to the summit of Everest. The surface of the moon.
+  Complexity reduction: FK 17.3 -> 7.8
+  Length: 39 -> 39 words
+
+Change 27:
+  Original: The documentary profiled individuals for whom risk is not a deterrent but an integral component of the pursuit.
+  Simplified: The documentary profiled individuals for whom risk is not a deterrent. An integral component of the pursuit.
+  Complexity reduction: FK 13.7 -> 10.6
+  Length: 19 -> 19 words
+
+Change 28:
+  Original: A cave diver, navigating the submerged, labyrinthine passages of a cenote in Mexico, spoke of the "invisible architecture" of the tunnels, a network carved by water over millennia, holding within its depths the preserved remains of extinct megafauna and evidence of the first humans to inhabit the Americas.
+  Simplified: A cave diver, navigating the submerged, labyrinthine passages of a cenote in Mexico. Spoke of the `` unseen architecture '' of the tunnels, a network carved by water over millennia. Holding within its depths the preserved remains of extinct megafauna. Evidence of the first humans to inhabit the Americas.
+  Complexity reduction: FK 24.5 -> 10.1
+  Length: 56 -> 56 words
+
+Change 29:
+  Original: Her words were measured, her demeanor calm, yet the environment she described was one of absolute commitment, where a single navigational error or a plume of silt could prove fatal.
+  Simplified: Her words were measured, her demeanor calm. The environment she described was one of absolute commitment, where a single navigational error. A plume of silt could prove fatal.
+  Complexity reduction: FK 15.0 -> 7.4
+  Length: 34 -> 33 words
+
+Change 30:
+  Original: The silence of those underwater caves was not the empty silence of the void, but a heavy, historical silence, a repository of secrets waiting to be deciphered by those brave or foolhardy enough to venture within.
+  Simplified: The silence of those underwater caves was not the empty silence of the void. A heavy, historical silence, a repository of secrets waiting those deciphers to brave. Foolhardy enough to venture within.
+  Complexity reduction: FK 18.1 -> 9.2
+  Length: 40 -> 37 words
+
+Change 31:
+  Original: This, the documentary posited, is the paradox of exploration: the safer we make the endeavor through technology, the more we insulate ourselves from the very experience we seek, yet without that technology, the endeavor becomes impossible.
+  Simplified: This, the documentary posited. Is the paradox of exploration: the safer we make the endeavor through technology. The more we insulate ourselves from the very experience we seek. Without that technology, the endeavor becomes impossible.
+  Complexity reduction: FK 21.7 -> 11.4
+  Length: 43 -> 42 words
+
+Change 32:
+  Original: Ultimately, the documentary concluded not with a sense of finality, but with a profound appreciation for the vast unknown that still surrounds us.
+  Simplified: Ultimately, the documentary concluded not with a sense of finality. With a profound appreciation for the vast unknown that still surrounds us.
+  Complexity reduction: FK 14.9 -> 10.7
+  Length: 26 -> 25 words
+
+Change 33:
+  Original: The maps of our world, so detailed from a satellite's perspective, are deceptive; they depict a planet fully known, its coastlines charted, its peaks named.
+  Simplified: The maps of our world. Detailed from a satellite 's perspective, are deceptive; they depict a planet fully known. Its coastlines charted, its peaks named.
+  Complexity reduction: FK 12.1 -> 5.6
+  Length: 32 -> 31 words
+
+Change 34:
+  Original: Yet, as this journey revealed, the true geography of our planet is not merely a matter of latitude and longitude, but of depth and pressure, of chemical composition and microbial life, of historical contingency and future possibility.
+  Simplified: Yet, as this journey revealed. The true geography of our planet is not merely a matter of latitude. Longitude, but of depth. Pressure, of chemical composition. Microbial life, of historical contingency. Future possibility.
+  Complexity reduction: FK 21.2 -> 10.6
+  Length: 43 -> 43 words
+
+Change 35:
+  Original: The hadal zone of the ocean trenches, the deep subsurface biosphere, the remote ice sheets of Antarctica—these remain as mysterious as the dark side of a distant moon.
+  Simplified: The hadal zone of the ocean trenches, the deep subsurface biosphere. The remote ice sheets of Antarctica—these remain as mysterious as the dark side of a distant moon.
+  Complexity reduction: FK 13.0 -> 7.6
+  Length: 31 -> 31 words
+
+Change 36:
+  Original: The narrative of exploration is far from over; it has merely shifted its focus from the horizontal to the vertical, from the terrestrial to the subterranean and the submarine.
+  Simplified: The narrative of exploration is far from over; it has merely shifted its focus from the horizontal to the vertical. From the terrestrial to the subterranean. The submarine.
+  Complexity reduction: FK 16.9 -> 11.4
+  Length: 32 -> 32 words
+
+Change 37:
+  Original: And in this shift lies a humbling truth: we are not masters of our world, but merely its most recent, and perhaps most transient, inhabitants.
+  Simplified: And in this shift lies a humbling truth: we are not masters of our world. Merely its most recent. Perhaps most transient, inhabitants.
+  Complexity reduction: FK 11.2 -> 4.8
+  Length: 30 -> 28 words
+
+Change 38:
+  Original: We are living in a golden age of discovery, not of new continents, but of new realities, and the most profound revelations about our place in the cosmos may very well lie not in the stars, but in the uncharted recesses of our own, still-mysterious planet.
+  Simplified: We are living in a golden age of discovery, not of new continents. Of new realities. The most profound revelations about our place in the cosmos may very well lie not in the stars. In the uncharted recesses of our own, still-mysterious planet.
+  Complexity reduction: FK 21.1 -> 7.8
+  Length: 52 -> 49 words
+
+Change 39:
+  Original: The faint, bioluminescent glow of a deep-sea jellyfish, or the slow metabolism of a rock-dwelling bacterium in the Atacama, are not just biological curiosities; they are philosophical beacons, illuminating the profound interconnectedness of life and the enduring power of the human spirit to seek it out, no matter how dark, how deep, or how distant the frontier.
+  Simplified: The faint, bioluminescent glow of a deep-sea jellyfish. The slow metabolism of a rock-dwelling bacterium in the Atacama. Are not just biological curiosities; they are philosophical beacons, lighting the profound interconnectedness of life. The enduring power of the human spirit to seek it out, no matter how dark. How deep. How distant the frontier.
+  Complexity reduction: FK 28.8 -> 10.7
+  Length: 66 -> 64 words
+

@@ -1,0 +1,21 @@
+## Welcome to This Document
+
+This is a sample document with different formatting styles.
+
+### Features
+
+Here are the main features:
+- **Bold text** is highlighted with yellow background
+- **Important words** stand out
+- Headings are properly styled
+
+### How It Works
+
+The converter reads the text file and applies the following rules:
+- Lines starting with ## become h2 headings
+- Lines starting with ### become h3 headings
+- Text wrapped in ** gets a yellow background color
+
+## Conclusion
+
+This is a simple but powerful text to PDF converter.

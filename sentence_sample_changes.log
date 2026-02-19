@@ -1,0 +1,56 @@
+Sentence Simplification Report for B1 Level (Penguin Readers Level 3-4)
+Original file: sentence_sample.txt
+Simplified file: sentence_sample_simplified.txt
+Total sentences processed: 8
+Sentences simplified: 8
+
+================================================================================
+
+Change 1:
+  Original: Along the edge of the abandoned railway stood a weather-worn signal tower that had not functioned for decades, yet it continued to command the landscape with quiet authority.
+  Simplified: Along the edge of the empty railway stood a old signal tower that had not worked for decades. It continued to control the land with quiet power.
+  Complexity reduction: FK 14.7 -> 6.3
+  Length: 30 -> 29 words
+
+Change 2:
+  Original: Villagers passing beneath it rarely noticed the structure itself; instead, they sensed a lingering presence, as though the countless journeys it had once governed had left an invisible imprint on the air.
+  Simplified: Villagers passing beneath it rarely noticed the building itself; instead, they sensed a lasting feeling. As though the many trips it had once controlled had left an unseen mark on the air.
+  Complexity reduction: FK 15.7 -> 7.6
+  Length: 36 -> 36 words
+
+Change 3:
+  Original: In the early mornings, mist gathered around its iron staircase, and the rising sun filtered through the broken windows, illuminating particles of dust that drifted like suspended memories.
+  Simplified: In the early mornings, mist gathered around its iron staircase. The rising sun passed through the broken windows. Lighting bits of dust that floated like hanging thoughts.
+  Complexity reduction: FK 16.0 -> 5.0
+  Length: 32 -> 31 words
+
+Change 4:
+  Original: Though the trains no longer ran, the tower remained a monument to motion — a reminder that movement can persist long after the travelers have disappeared.
+  Simplified: Though the trains no longer ran. The tower remained a memorial to motion — a reminder that movement can continue long after the travelers have gone.
+  Complexity reduction: FK 13.0 -> 8.2
+  Length: 28 -> 28 words
+
+Change 5:
+  Original: In the decades following the construction of the coastal dam, the surrounding marshland did not simply disappear but transformed into a carefully balanced ecosystem whose stability depended on constant human negotiation.
+  Simplified: In the decades following the building of the coastal dam. The surrounding wet land did not simply disappear. Changed into a carefully even system whose balance relied on constant human talk.
+  Complexity reduction: FK 20.1 -> 7.5
+  Length: 33 -> 34 words
+
+Change 6:
+  Original: Engineers adjusted water gates according to seasonal predictions, while biologists monitored migratory patterns that no longer followed their ancient routes with certainty.
+  Simplified: Engineers changed water gates according to seasonal guesses. Biologists watched moving ways that no longer followed their old paths with sure.
+  Complexity reduction: FK 18.2 -> 8.2
+  Length: 24 -> 23 words
+
+Change 7:
+  Original: What appeared, to casual observers, to be a triumph of control was in fact an ongoing compromise between intention and consequence, for every intervention solved one problem while quietly generating another.
+  Simplified: What appeared, to casual observers. To be a success of control was in fact an ongoing agreement between plan. Result, for every help solved one problem while quietly generating another.
+  Complexity reduction: FK 19.3 -> 9.2
+  Length: 35 -> 35 words
+
+Change 8:
+  Original: Over time, the residents came to understand that preservation was not the act of freezing nature in place, but the responsibility of adapting alongside it, accepting that permanence exists only as a story people tell themselves in order to feel secure.
+  Simplified: Over time. The people came to understand that keeping was not the act of stopping nature in place. The duty of changing with it. Taking that staying exists only as a story people tell themselves in order to feel safe.
+  Complexity reduction: FK 20.8 -> 6.4
+  Length: 45 -> 44 words
+

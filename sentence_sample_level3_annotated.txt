@@ -1,0 +1,31 @@
+Level-3+ Vocabulary Annotated Text
+==================================================
+Level-3+ words are shown in **bold**
+Definitions appear after each sentence
+==================================================
+
+Along the edge of the abandoned railway stood a weather-worn signal tower that had not **functioned** for decades, yet it continued to command the landscape with quiet authority.
+**Villagers** passing beneath it rarely noticed the structure itself; instead, they **sensed** a **lingering** presence, as though the **countless** **journeys** it had once **governed** had left an invisible **imprint** on the air.
+    **Villagers**: (noun) A person who lives in, or comes from, a village.
+    **sensed**: (verb) To use biological senses: to either see, hear, smell, taste, or feel.; (adjective) (in combination) Having a specified number or kind of senses.
+In the early **mornings**, **mist** gathered around **its** iron **staircase**, and the rising sun **filtered** through the broken windows, **illuminating** particles of dust that **drifted** like suspended memories.
+    **mornings**: (noun) The part of the day from dawn to noon.
+    **mist**: (noun) Water or other liquid finely suspended in air.; (verb) To form mist.
+    **staircase**: (noun) A flight of stairs; a stairway.; (verb) To modify (a signal, a graph, etc.) so as to reduce a smooth curve to a series of discrete steps.
+Though the **trains** no longer ran, the tower remained a **monument** to motion — a **reminder** that movement can **persist** long after the **travelers** have disappeared.
+    **trains**: (noun) Elongated portion.; (verb) To practice an ability.
+    **monument**: (noun) A structure built for commemorative or symbolic reasons, or as a memorial; a commemoration.; (verb) To mark or memorialize with a monument.
+    **reminder**: (noun) Someone or something that reminds.
+    **persist**: (verb) To go on stubbornly or resolutely.
+    **travelers**: (noun) A member of a particular nomadic ethnic minority in Ireland, the Pavee.; (noun) One who travels, especially to distant lands.
+In the decades following the construction of the coastal **dam**, the surrounding **marshland** did not simply disappear but transformed into a carefully balanced **ecosystem** whose stability **depended** on constant human **negotiation**.
+    **negotiation**: (noun) The process of achieving agreement through discussion.
+Engineers adjusted water gates according to **seasonal** **predictions**, while **biologists** **monitored** **migratory** patterns that no longer followed **their** ancient **routes** with **certainty**.
+    **seasonal**: (noun) Anything that is seasonal, such as a financial trend, a product for sale, or an employee.; (adjective) Of, related to or reliant on a season or period of the year, especially with regard to weather characteristics.
+    **predictions**: (noun) A statement of what will happen in the future.
+    **monitored**: (verb) To watch over; to guard.
+    **routes**: (noun) A course or way which is traveled or passed.; (verb) To direct or divert along a particular course.
+What appeared, to **casual** **observers**, to be a triumph of control was in fact an ongoing compromise between intention and consequence, for every intervention solved one problem while quietly **generating** another.
+    **observers**: (noun) One who makes observations, monitors or takes notice
+Over time, the residents came to understand that preservation was not the act of **freezing** nature in place, but the responsibility of **adapting** **alongside** it, accepting that **permanence** exists only as a story people tell themselves in order to feel secure.
+    **permanence**: (noun) The state of being permanent.
